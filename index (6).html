@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Formation en Développement des solutions digitales | MID.MA à Rabat</title>
+<meta name="description" content="Passez de l'exécution à la conception de solutions digitales et à l'analyse de données. Formation pratique à Rabat : MVP, logique métier, tableaux de bord, sécurité, intégration et automatisation.">
+<meta name="keywords" content="formation développement solutions digitales, MVP, tableaux de bord, analyse de données, PHP, MySQL, PostgreSQL, React, Node.js, formation Rabat, MID.MA">
+<meta name="author" content="MID.MA — Modern Innovation Digital">
+<link rel="canonical" href="https://www.mid.ma/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MID.MA">
+<meta property="og:title" content="Formation en Développement des solutions digitales | MID.MA">
+<meta property="og:description" content="Concevez des solutions digitales et analysez vos données. Une formation 100 % pratique au Centre d'Excellence, à Rabat.">
+<meta property="og:url" content="https://www.mid.ma/">
+<meta property="og:image" content="https://www.mid.ma/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_MA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Formation en Développement des solutions digitales | MID.MA">
+<meta name="twitter:description" content="MVP, logique métier, tableaux de bord, sécurité, automatisation : apprenez en construisant, à Rabat.">
+<meta name="twitter:image" content="https://www.mid.ma/assets/og-cover.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Développement des solutions digitales",
+  "description": "Formation pratique à la conception de solutions digitales et à l'analyse de données : MVP, événements et logique métier, tableaux de bord, sécurité et permissions, intégration et automatisation.",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "MID.MA — Modern Innovation Digital",
+    "url": "https://www.mid.ma/",
+    "logo": "https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/small.jpg",
+    "email": "info@mid.ma",
+    "telephone": "+212624788373",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Centre d'Excellence, Hay Sahrij, N° 33, Complément C",
+      "addressLocality": "Rabat",
+      "addressCountry": "MA"
+    }
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'midnight': '#0B3984',
+          'midnight-deep': '#071F4D',
+          'midnight-card': '#123B85',
+          'neon': '#00F076',
+          'gold': '#FFC11A',
+          'ink': '#0A1730'
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['"Inter"', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace']
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 4rem; }
+  body { background-color: #0B3984; }
+  .cta-neon { background-color: #00F076; color: #0A1730; transition: transform .2s ease, box-shadow .2s ease; }
+  .cta-neon:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -8px rgba(0,240,118,.55); }
+  a:focus-visible, button:focus-visible { outline: 2px solid #00F076; outline-offset: 3px; }
+  .hero-fallback { background: radial-gradient(circle at 20% 20%, #123B85 0%, #071F4D 70%); }
+  .card { transition: transform .25s ease, border-color .25s ease; }
+  .card:hover { transform: translateY(-4px); border-color: rgba(0,240,118,.5); }
+
+  /* Fenêtre de réservation (reservation.php en iframe) */
+  #reservation-modal { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; padding: 1rem; }
+  #reservation-modal.open { display: flex; }
+  #reservation-modal .modal-overlay { position: absolute; inset: 0; background: rgba(7,31,77,.85); backdrop-filter: blur(4px); }
+  #reservation-modal .modal-box { position: relative; width: 100%; max-width: 640px; max-height: 90vh; background: #0B3984; border: 1px solid rgba(255,255,255,.12); border-radius: 1.5rem; overflow: hidden; box-shadow: 0 30px 80px -20px rgba(0,0,0,.6); animation: modal-in .25s ease; }
+  @keyframes modal-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+  #reservation-modal iframe { width: 100%; height: 85vh; max-height: 720px; border: 0; display: block; background: #0B3984; }
+  #reservation-modal .modal-close { position: absolute; top: .75rem; right: .75rem; z-index: 2; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 9999px; background: rgba(7,31,77,.8); color: #fff; border: 1px solid rgba(255,255,255,.2); cursor: pointer; }
+  #reservation-modal .modal-close:hover { background: #00F076; color: #0A1730; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card, .cta-neon { transition: none; }
+    #reservation-modal .modal-box { animation: none; }
+  }
+</style>
+</head>
+
+<body class="font-body text-white">
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<header class="fixed top-0 inset-x-0 z-50 bg-midnight-deep/90 backdrop-blur border-b border-white/10">
+  <nav class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between" aria-label="Navigation principale">
+    <a href="#accueil" class="flex items-center" aria-label="MID.MA — Accueil">
+      <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/small.jpg" alt="Logo MID.MA" class="h-10 w-auto rounded">
+    </a>
+
+    <div class="hidden lg:flex items-center gap-8 font-medium text-sm">
+      <a href="#accueil" class="hover:text-neon transition-colors">Accueil</a>
+      <a href="#programme" class="hover:text-neon transition-colors">Programme</a>
+      <a href="#methode" class="hover:text-neon transition-colors">Méthode</a>
+      <a href="#infos" class="hover:text-neon transition-colors">Infos pratiques</a>
+      <a href="#contact" class="hover:text-neon transition-colors">Contact</a>
+    </div>
+
+    <button type="button" data-open-reservation class="hidden lg:inline-flex cta-neon font-semibold text-sm px-5 py-2.5 rounded-full">
+      Réserver ma place
+    </button>
+
+    <button id="menu-toggle" class="lg:hidden p-2" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="hidden lg:hidden bg-midnight-deep border-t border-white/10 px-5 py-4 space-y-3 font-medium text-sm">
+    <a href="#accueil" class="block py-1.5">Accueil</a>
+    <a href="#programme" class="block py-1.5">Programme</a>
+    <a href="#methode" class="block py-1.5">Méthode</a>
+    <a href="#infos" class="block py-1.5">Infos pratiques</a>
+    <a href="#contact" class="block py-1.5">Contact</a>
+    <button type="button" data-open-reservation class="cta-neon block w-full text-center font-semibold px-5 py-2.5 rounded-full mt-3">Réserver ma place</button>
+  </div>
+</header>
+
+<main id="accueil">
+
+<!-- ============================================================
+     HERO
+============================================================ -->
+<section class="relative min-h-screen flex items-center pt-16 overflow-hidden">
+  <video class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline aria-hidden="true"
+         onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
+    <source src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/vid1.mp4" type="video/mp4">
+  </video>
+  <div id="hero-fallback" class="hero-fallback absolute inset-0" style="display:none"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-midnight/70 via-midnight/60 to-midnight-deep/90"></div>
+
+  <div class="relative max-w-5xl mx-auto px-5 sm:px-8 py-16 text-center">
+    <p class="font-mono text-neon text-xs sm:text-sm tracking-[0.2em] uppercase mb-5">Centre d'Excellence · Rabat</p>
+    <p class="font-display text-xl sm:text-2xl text-white/90 mb-2">Formation en</p>
+    <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-7xl leading-[1.05] mb-6">
+      Développement<br>
+      <span class="text-gold">des solutions</span>
+      <span class="text-neon">digitales</span>
+    </h1>
+    <p class="text-white/90 text-lg sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+      Passez de l'exécution à la <strong class="text-white">conception</strong> de solutions digitales et à l'<strong class="text-white">analyse de données</strong>. On n'apprend pas sur un tableau : on construit, on teste et on déploie.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <button type="button" data-open-reservation class="cta-neon font-semibold px-8 py-3.5 rounded-full text-base w-full sm:w-auto">
+        Réserver ma place
+      </button>
+      <a href="#programme" class="border border-white/30 hover:border-neon hover:text-neon transition-colors font-medium px-8 py-3.5 rounded-full text-base w-full sm:w-auto">
+        Découvrir le programme
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHIFFRES CLÉS
+============================================================ -->
+<section class="bg-midnight-deep border-y border-white/10">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8 py-10 grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+    <div><p class="font-display font-bold text-3xl text-neon">5</p><p class="text-white/70 text-sm mt-1">modules clés</p></div>
+    <div><p class="font-display font-bold text-3xl text-gold">100 %</p><p class="text-white/70 text-sm mt-1">pratique</p></div>
+    <div><p class="font-display font-bold text-3xl text-neon">1</p><p class="text-white/70 text-sm mt-1">MVP livré</p></div>
+    <div><p class="font-display font-bold text-3xl text-gold">Rabat</p><p class="text-white/70 text-sm mt-1">en présentiel</p></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROGRAMME
+============================================================ -->
+<section id="programme" class="py-20 sm:py-28 bg-midnight">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mb-14">
+      <p class="font-mono text-neon text-xs tracking-[0.2em] uppercase mb-4">Au programme</p>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight mb-5">Cinq compétences pour concevoir de vraies solutions</h2>
+      <p class="text-white/70 text-lg leading-relaxed">Chaque module s'appuie sur des cas concrets. À la fin, vous savez imaginer, construire, sécuriser et analyser une application complète.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="card bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3">01 · MVP</p>
+        <h3 class="font-display font-semibold text-xl mb-3">Concrétisation de MVP</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Transformez une idée en prototype fonctionnel, prêt à être testé auprès de vrais utilisateurs.</p>
+      </article>
+      <article class="card bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3">02 · Events &amp; Business Logic</p>
+        <h3 class="font-display font-semibold text-xl mb-3">Événements et logique métier</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Programmez les règles et les réactions qui donnent vie à votre application et automatisent vos processus.</p>
+      </article>
+      <article class="card bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3">03 · Dashboards &amp; Data Analytics</p>
+        <h3 class="font-display font-semibold text-xl mb-3">Tableaux de bord et analyse de données</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Créez des tableaux de bord clairs pour suivre vos indicateurs et décider à partir de données fiables.</p>
+      </article>
+      <article class="card bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3">04 · Security &amp; Permissions</p>
+        <h3 class="font-display font-semibold text-xl mb-3">Sécurité et permissions</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Gérez les comptes, les rôles et les droits d'accès pour protéger vos données et vos utilisateurs.</p>
+      </article>
+      <article class="card bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3">05 · Integration &amp; Automation</p>
+        <h3 class="font-display font-semibold text-xl mb-3">Intégration et automatisation</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Connectez vos outils entre eux et automatisez les tâches répétitives pour gagner du temps.</p>
+      </article>
+      <article class="card rounded-2xl p-6 bg-gradient-to-br from-neon/15 to-gold/10 border border-neon/40 flex flex-col justify-between">
+        <div>
+          <p class="font-mono text-xs text-gold mb-3">Objectif final</p>
+          <h3 class="font-display font-semibold text-xl mb-3">Passer de l'exécution à la conception</h3>
+          <p class="text-white/80 text-sm leading-relaxed">Vous ne suivez plus des consignes : vous concevez la solution et vous la défendez.</p>
+        </div>
+        <button type="button" data-open-reservation class="mt-6 text-left text-sm font-semibold text-neon hover:underline">Réserver ma place →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MÉTHODE
+============================================================ -->
+<section id="methode" class="py-20 sm:py-28 bg-midnight-deep">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mb-14">
+      <p class="font-mono text-neon text-xs tracking-[0.2em] uppercase mb-4">Méthode</p>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-tight">Comment ça marche ?</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-8">
+      <div>
+        <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/assets/rad1.jpg" alt="Modélisation des données" loading="lazy" class="rounded-2xl mb-5 w-full aspect-[4/3] object-cover">
+        <p class="font-mono text-xs text-neon/80 mb-2">Étape 1</p>
+        <h3 class="font-display font-semibold text-lg mb-2">Structurer les données</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Vous construisez une base de données solide avant de dessiner la moindre interface.</p>
+      </div>
+      <div>
+        <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/assets/rad2.jpg" alt="Développement de l'application" loading="lazy" class="rounded-2xl mb-5 w-full aspect-[4/3] object-cover">
+        <p class="font-mono text-xs text-neon/80 mb-2">Étape 2</p>
+        <h3 class="font-display font-semibold text-lg mb-2">Construire la solution</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Vous développez l'application, ses règles métier, ses droits d'accès et ses automatisations.</p>
+      </div>
+      <div>
+        <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/assets/rad3.jpg" alt="Tableaux de bord et mise en production" loading="lazy" class="rounded-2xl mb-5 w-full aspect-[4/3] object-cover">
+        <p class="font-mono text-xs text-neon/80 mb-2">Étape 3</p>
+        <h3 class="font-display font-semibold text-lg mb-2">Analyser et déployer</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Vous créez vos tableaux de bord et mettez en ligne une solution prête pour de vrais utilisateurs.</p>
+      </div>
+    </div>
+
+    <div class="mt-16 text-center">
+      <p class="font-mono text-xs uppercase tracking-wider text-white/50 mb-5">Technologies utilisées</p>
+      <ul class="flex flex-wrap justify-center gap-3 text-sm font-mono">
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">MySQL</li>
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">PostgreSQL</li>
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">PHP</li>
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">JavaScript / Node.js</li>
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">React</li>
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">DeepSeek (IA)</li>
+        <li class="px-4 py-2 rounded-full border border-white/15 bg-white/5">Cloud</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     INFOS PRATIQUES
+============================================================ -->
+<section id="infos" class="py-20 sm:py-28 bg-midnight">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mb-12">
+      <p class="font-mono text-neon text-xs tracking-[0.2em] uppercase mb-4">Infos pratiques</p>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-tight">Cette formation est faite pour vous si…</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-gold mb-2 uppercase tracking-wider">Pour qui ?</p>
+        <p class="text-white/85 leading-relaxed">Employés, étudiants et porteurs de projets qui veulent créer leurs propres solutions digitales.</p>
+      </div>
+      <div class="bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-gold mb-2 uppercase tracking-wider">Où ?</p>
+        <p class="text-white/85 leading-relaxed">Centre d'Excellence, Hay Sahrij, N° 33, Complément C, Rabat.</p>
+      </div>
+      <div class="bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-gold mb-2 uppercase tracking-wider">Format</p>
+        <p class="text-white/85 leading-relaxed">Ateliers pratiques en présentiel, avec un encadrement de terrain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT + INSCRIPTION
+============================================================ -->
+<section id="contact" class="py-20 sm:py-28 bg-midnight-deep">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="font-mono text-neon text-xs tracking-[0.2em] uppercase mb-4">Inscription &amp; contact</p>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mb-5">Prêt à concevoir vos propres solutions digitales ?</h2>
+      <p class="text-white/70 text-lg mb-8">Réservez votre place en quelques clics, ou écrivez-nous pour poser vos questions.</p>
+      <button type="button" data-open-reservation class="cta-neon inline-flex font-semibold px-10 py-4 rounded-full text-base">Réserver ma place</button>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3 uppercase tracking-wider">WhatsApp</p>
+        <ul class="space-y-2 text-white/85">
+          <li><a href="https://wa.me/212624788373" target="_blank" rel="noopener" class="hover:text-neon">06 24 78 83 73</a></li>
+          <li><a href="https://wa.me/212603195685" target="_blank" rel="noopener" class="hover:text-neon">06 03 19 56 85</a></li>
+        </ul>
+      </div>
+      <div class="bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3 uppercase tracking-wider">E-mail</p>
+        <a href="mailto:info@mid.ma" class="text-white/85 hover:text-neon">info@mid.ma</a>
+        <p class="text-white/60 text-sm mt-2">Réponse sous 24 h ouvrées.</p>
+      </div>
+      <div class="bg-midnight-card/60 border border-white/10 rounded-2xl p-6">
+        <p class="font-mono text-xs text-neon/80 mb-3 uppercase tracking-wider">Adresse</p>
+        <p class="text-white/85 leading-relaxed">Centre d'Excellence<br>Hay Sahrij, N° 33, Complément C<br>Rabat, Maroc</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Centre+d%27Excellence+Hay+Sahrij+Rabat" target="_blank" rel="noopener" class="inline-block mt-3 text-sm text-neon hover:underline">Voir l'itinéraire →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="bg-midnight-deep border-t border-white/10 pt-14 pb-8">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-10 mb-10">
+    <div>
+      <a href="#accueil" class="block mb-4"><img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/small.jpg" alt="Logo MID.MA" loading="lazy" class="h-10 w-auto rounded"></a>
+      <p class="text-white/60 text-sm leading-relaxed">Modern Innovation Digital — l'apprentissage par la pratique, à Rabat.</p>
+    </div>
+    <div>
+      <p class="font-mono text-xs uppercase tracking-wider text-white/50 mb-4">Liens rapides</p>
+      <ul class="space-y-2.5 text-sm text-white/70">
+        <li><a href="#programme" class="hover:text-neon">Programme</a></li>
+        <li><a href="#methode" class="hover:text-neon">Méthode</a></li>
+        <li><a href="#contact" class="hover:text-neon">Contact</a></li>
+        <li><button type="button" data-open-reservation class="hover:text-neon">Réserver ma place</button></li>
+        <li><a href="mentions-legales.html" class="hover:text-neon">Mentions légales</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-mono text-xs uppercase tracking-wider text-white/50 mb-4">Coordonnées</p>
+      <ul class="space-y-2.5 text-sm text-white/70">
+        <li>Hay Sahrij, N° 33, Complément C, Rabat</li>
+        <li><a href="mailto:info@mid.ma" class="hover:text-neon">info@mid.ma</a></li>
+        <li><a href="tel:+212624788373" class="hover:text-neon">06 24 78 83 73</a> · <a href="tel:+212603195685" class="hover:text-neon">06 03 19 56 85</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-8 border-t border-white/10 text-center text-white/40 text-xs">
+    © 2026 MID.MA — Modern Innovation Digital. Tous droits réservés.
+  </div>
+</footer>
+
+<!-- ============================================================
+     FENÊTRE DE RÉSERVATION (reservation.php via iframe)
+============================================================ -->
+<div id="reservation-modal" role="dialog" aria-modal="true" aria-labelledby="reservation-modal-title">
+  <div class="modal-overlay" data-close-reservation></div>
+  <div class="modal-box">
+    <button type="button" class="modal-close" data-close-reservation aria-label="Fermer la fenêtre de réservation">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </button>
+    <h2 id="reservation-modal-title" class="sr-only">Formulaire de réservation</h2>
+    <iframe id="reservation-iframe" src="about:blank" title="Formulaire de réservation MID.MA" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  toggle.addEventListener('click', () => {
+    const isHidden = menu.classList.toggle('hidden');
+    toggle.setAttribute('aria-expanded', String(!isHidden));
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.add('hidden');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // ---- Fenêtre de réservation ----
+  const modal = document.getElementById('reservation-modal');
+  const iframe = document.getElementById('reservation-iframe');
+  const RESERVATION_URL = 'https://treso.ma/mid/reservation.php';
+  let lastFocused = null;
+
+  function openReservationModal() {
+    lastFocused = document.activeElement;
+    iframe.src = RESERVATION_URL; // recharge le formulaire à chaque ouverture
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    menu.classList.add('hidden');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  function closeReservationModal() {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    iframe.src = 'about:blank';
+    if (lastFocused) lastFocused.focus();
+  }
+  document.querySelectorAll('[data-open-reservation]').forEach(b => b.addEventListener('click', openReservationModal));
+  document.querySelectorAll('[data-close-reservation]').forEach(el => el.addEventListener('click', closeReservationModal));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeReservationModal(); });
+
+  // Anciens liens (#formulaire) : ouvrir directement la réservation
+  if (window.location.hash === '#formulaire') openReservationModal();
+</script>
+
+</body>
+</html>
