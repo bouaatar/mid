@@ -95,7 +95,12 @@
   #reservation-modal .modal-close { position: absolute; top: .75rem; right: .75rem; z-index: 2; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 9999px; background: rgba(7,31,77,.8); color: #fff; border: 1px solid rgba(255,255,255,.2); cursor: pointer; }
   #reservation-modal .modal-close:hover { background: #00F076; color: #0A1730; }
 
+  /* Animation des flèches (section Méthode) */
+  .step-art .flow { animation: flow 1.2s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -14; } }
+
   @media (prefers-reduced-motion: reduce) {
+    .step-art .flow { animation: none; }
     html { scroll-behavior: auto; }
     .card, .cta-neon { transition: none; }
     #reservation-modal .modal-box { animation: none; }
@@ -248,23 +253,83 @@
     </div>
 
     <div class="grid sm:grid-cols-3 gap-8">
+      <!-- Étape 1 -->
       <div>
-        <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/assets/rad1.jpg" alt="Modélisation des données" loading="lazy" class="rounded-2xl mb-5 w-full aspect-[4/3] object-cover">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Une idée transformée en base de données organisée" class="step-art rounded-2xl mb-5 w-full aspect-[4/3] bg-midnight border border-white/10">
+          <g stroke="#FFC11A" stroke-width="3" stroke-linecap="round" fill="none">
+            <path d="M76 66V54M40 80l-9-9M112 80l9-9M30 114H18M122 114h12"/>
+            <path d="M64 146c0-14-22-20-22-40a34 34 0 0 1 68 0c0 20-22 26-22 40z" stroke-linejoin="round"/>
+            <path d="M64 156h24M68 166h16M68 122l8-14 8 14"/>
+          </g>
+          <path class="flow" d="M140 116H220" fill="none" stroke="#00F076" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+          <path d="M214 107l12 9-12 9" fill="none" stroke="#00F076" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#071F4D" stroke="#00F076" stroke-width="3">
+            <path d="M250 76v80c0 9 22 16 48 16s48-7 48-16V76"/>
+            <ellipse cx="298" cy="76" rx="48" ry="16"/>
+            <path fill="none" d="M250 103c0 9 22 16 48 16s48-7 48-16M250 130c0 9 22 16 48 16s48-7 48-16"/>
+          </g>
+          <text x="76" y="204" fill="#FFC11A" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Idée</text><text x="298" y="204" fill="#00F076" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Base de données</text>
+          <g fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="2">
+            <path d="M170 248h20M250 248h20"/>
+            <g fill="#071F4D"><rect x="90" y="228" width="80" height="44" rx="6"/><rect x="190" y="228" width="60" height="44" rx="6"/><rect x="270" y="228" width="60" height="44" rx="6"/></g>
+            <path d="M90 242h80M102 253h46M102 263h32M190 242h60M202 253h36M202 263h24M270 242h60M282 253h36M282 263h24"/>
+          </g>
+        </svg>
         <p class="font-mono text-xs text-neon/80 mb-2">Étape 1</p>
-        <h3 class="font-display font-semibold text-lg mb-2">Structurer les données</h3>
-        <p class="text-white/70 text-sm leading-relaxed">Vous construisez une base de données solide avant de dessiner la moindre interface.</p>
+        <h3 class="font-display font-semibold text-lg mb-2">De l'idée aux données</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Vous partez de votre idée et la transformez en une base de données claire et bien organisée.</p>
       </div>
+      <!-- Étape 2 -->
       <div>
-        <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/assets/rad2.jpg" alt="Développement de l'application" loading="lazy" class="rounded-2xl mb-5 w-full aspect-[4/3] object-cover">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Personnalisation de l'application et réactions aux événements" class="step-art rounded-2xl mb-5 w-full aspect-[4/3] bg-midnight border border-white/10">
+          <rect x="30" y="30" width="340" height="106" rx="12" fill="#071F4D" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/>
+          <g stroke="#FFFFFF" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"><path d="M54 62h180M54 88h180M54 114h180"/></g>
+          <g stroke="#00F076" stroke-width="4" stroke-linecap="round"><path d="M54 62h120M54 88h60M54 114h145"/></g>
+          <g fill="#FFFFFF"><circle cx="174" cy="62" r="8"/><circle cx="114" cy="88" r="8"/><circle cx="199" cy="114" r="8"/></g>
+          <g><circle cx="272" cy="83" r="13" fill="#00F076"/><circle cx="306" cy="83" r="13" fill="#FFC11A"/><circle cx="340" cy="83" r="13" fill="#FFFFFF"/></g>
+          <circle cx="306" cy="83" r="19" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+          <rect x="30" y="162" width="146" height="40" rx="10" fill="#071F4D" stroke="#FFC11A" stroke-width="2"/>
+          <text x="103" y="187" fill="#FFC11A" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Clic</text>
+          <path class="flow" d="M182 182H220" fill="none" stroke="#00F076" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+          <rect x="226" y="162" width="144" height="40" rx="10" fill="#071F4D" stroke="#00F076" stroke-width="2"/>
+          <text x="298" y="187" fill="#00F076" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Action</text>
+          <rect x="30" y="216" width="146" height="40" rx="10" fill="#071F4D" stroke="#FFC11A" stroke-width="2"/>
+          <text x="103" y="241" fill="#FFC11A" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Nouvelle donnée</text>
+          <path class="flow" d="M182 236H220" fill="none" stroke="#00F076" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+          <rect x="226" y="216" width="144" height="40" rx="10" fill="#071F4D" stroke="#00F076" stroke-width="2"/>
+          <text x="298" y="241" fill="#00F076" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Notification</text>
+          <text x="200" y="282" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Événement → Réaction</text>
+        </svg>
         <p class="font-mono text-xs text-neon/80 mb-2">Étape 2</p>
-        <h3 class="font-display font-semibold text-lg mb-2">Construire la solution</h3>
-        <p class="text-white/70 text-sm leading-relaxed">Vous développez l'application, ses règles métier, ses droits d'accès et ses automatisations.</p>
+        <h3 class="font-display font-semibold text-lg mb-2">Personnaliser et gérer les événements</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Vous adaptez la solution à votre besoin et définissez les événements qui déclenchent ses actions.</p>
       </div>
+      <!-- Étape 3 -->
       <div>
-        <img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/assets/rad3.jpg" alt="Tableaux de bord et mise en production" loading="lazy" class="rounded-2xl mb-5 w-full aspect-[4/3] object-cover">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Génération du MVP et du tableau de bord, puis mise en ligne" class="step-art rounded-2xl mb-5 w-full aspect-[4/3] bg-midnight border border-white/10">
+          <g fill="#071F4D" stroke="#FFFFFF" stroke-width="2.5">
+            <rect x="34" y="104" width="76" height="146" rx="14"/>
+            <rect x="132" y="104" width="234" height="146" rx="12"/>
+          </g>
+          <path d="M60 116h24M132 130h234" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          <g fill="#FFFFFF"><circle cx="146" cy="117" r="3"/><circle cx="157" cy="117" r="3"/><circle cx="168" cy="117" r="3"/></g>
+          <rect x="46" y="132" width="52" height="34" rx="5" fill="#00F076"/>
+          <path d="M46 182h52M46 196h36" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+          <rect x="46" y="216" width="52" height="18" rx="9" fill="#FFC11A"/>
+          <g fill="#00F076"><rect x="150" y="196" width="18" height="38" rx="3"/><rect x="176" y="176" width="18" height="58" rx="3"/><rect x="202" y="186" width="18" height="48" rx="3"/><rect x="228" y="156" width="18" height="78" rx="3"/></g>
+          <circle cx="308" cy="188" r="30" fill="none" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="12"/>
+          <path d="M308 158a30 30 0 1 1-28.5 39.300" fill="none" stroke="#FFC11A" stroke-width="12"/>
+          <g transform="translate(200 52)">
+            <path d="M-34 24h66a19 19 0 0 0 2-38 28 28 0 0 0-52-9 24 24 0 0 0-16 47z" fill="#071F4D" stroke="#00F076" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M0 15V-9M-10 1L0-10 10 1" fill="none" stroke="#00F076" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <path class="flow" d="M72 98C72 66 100 56 148 54" fill="none" stroke="#00F076" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+          <path class="flow" d="M300 100C300 70 280 56 246 54" fill="none" stroke="#00F076" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+          <text x="72" y="276" fill="#FFC11A" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">MVP</text><text x="249" y="276" fill="#00F076" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">Dashboard</text><text x="310" y="34" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="13" text-anchor="middle">En ligne</text>
+        </svg>
         <p class="font-mono text-xs text-neon/80 mb-2">Étape 3</p>
-        <h3 class="font-display font-semibold text-lg mb-2">Analyser et déployer</h3>
-        <p class="text-white/70 text-sm leading-relaxed">Vous créez vos tableaux de bord et mettez en ligne une solution prête pour de vrais utilisateurs.</p>
+        <h3 class="font-display font-semibold text-lg mb-2">Générer et déployer</h3>
+        <p class="text-white/70 text-sm leading-relaxed">Vous générez votre MVP et son tableau de bord, puis vous les mettez en ligne.</p>
       </div>
     </div>
 
