@@ -92,7 +92,7 @@ fbq('track', 'PageView');
   window.addEventListener('message', function (e) {
     if (e.origin !== 'https://treso.ma') return;
     if (!e.data || e.data.type !== 'mid-reservation-success') return;
-    if (typeof fbq === 'function') fbq('track', 'Lead');
+    if (typeof fbq === 'function') fbq('track', 'Lead', {}, { eventID: e.data.eventId });
     window.location.href = 'merci.html' + window.location.search;
   });
 
