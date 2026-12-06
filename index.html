@@ -569,7 +569,7 @@ src="https://www.facebook.com/tr?id=2006182906702683&ev=PageView&noscript=1"/></
     if (!e.data || e.data.type !== 'mid-reservation-success') return;
     if (leadSent) return;
     leadSent = true;
-    if (typeof fbq === 'function') fbq('track', 'Lead');
+    if (typeof fbq === 'function') fbq('track', 'Lead', {}, { eventID: e.data.eventId });
   });
 
   // Anciens liens (#formulaire) : ouvrir directement la réservation
