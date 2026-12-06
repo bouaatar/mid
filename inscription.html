@@ -10,21 +10,22 @@
 <link rel="canonical" href="https://www.mid.ma/">
 
 <style>
-  :root { --bg:#0B3984; --deep:#071F4D; --neon:#00F076; --gold:#FFC11A; --ink:#0A1730; }
+  :root {
+    --bg:#0B3984; --deep:#071F4D; --neon:#00F076; --gold:#FFC11A; --ink:#0A1730;
+    /* Taille du logo : modifiez uniquement cette valeur */
+    --logo-h: 56px;
+  }
   * { box-sizing: border-box; }
   body { margin:0; font-family: Inter, system-ui, sans-serif; background: var(--bg); color:#fff; line-height:1.5; }
-  header { background: var(--deep); border-bottom:1px solid rgba(255,255,255,.1); padding:.75rem 1rem; text-align:center; }
-  header img { height:40px; border-radius:4px; }
+  header { background: var(--deep); border-bottom:1px solid rgba(255,255,255,.1); padding:.5rem 1rem; text-align:center; }
+  header a { display:inline-block; line-height:0; }
+  header img { height: var(--logo-h); width:auto; max-width:100%; border-radius:4px; display:block; }
   main { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
   .kicker { color: var(--neon); font: 500 .75rem monospace; letter-spacing:.18em; text-transform:uppercase; margin:0 0 .75rem; text-align:center; }
-  h1 { font-size: clamp(1.6rem, 6vw, 2.4rem); line-height:1.15; margin:0 0 1rem; text-align:center; }
+  h1 { font-size: clamp(1.6rem, 6vw, 2.4rem); line-height:1.15; margin:0 0 1.5rem; text-align:center; }
   h1 span { color: var(--gold); }
-  .lead { text-align:center; color: rgba(255,255,255,.85); margin:0 0 1.25rem; }
-  ul.benefits { list-style:none; padding:0; margin:0 0 1.5rem; display:grid; gap:.5rem; }
-  ul.benefits li { background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:12px; padding:.6rem .9rem; font-size:.95rem; }
-  ul.benefits li::before { content:"✓ "; color: var(--neon); font-weight:700; }
   .form-box { background: var(--bg); border:1px solid rgba(255,255,255,.15); border-radius:20px; overflow:hidden; box-shadow:0 20px 50px -20px rgba(0,0,0,.6); }
-  #reservation-iframe { width:100%; height: 760px; border:0; display:block; background: var(--bg); }
+  #reservation-iframe { width:100%; height: 880px; border:0; display:block; background: var(--bg); }
   .noscript { padding:1rem; text-align:center; }
   .noscript a { color: var(--neon); }
   .contact { text-align:center; font-size:.9rem; color: rgba(255,255,255,.75); margin-top:1.5rem; }
@@ -33,34 +34,28 @@
   footer a { color: inherit; }
 </style>
 
-<!-- ===== Meta Pixel : remplacez VOTRE_PIXEL_ID ===== -->
+<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', 'VOTRE_PIXEL_ID');
+fbq('init', '2006182906702683');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=VOTRE_PIXEL_ID&ev=PageView&noscript=1"></noscript>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2006182906702683&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 
 <body>
 <header>
-  <a href="https://www.mid.ma/"><img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/small.jpg" alt="Logo MID.MA" width="40" height="40"></a>
+  <a href="https://www.mid.ma/"><img src="https://raw.githubusercontent.com/bouaatar/mid/refs/heads/main/small.jpg" alt="Logo MID.MA"></a>
 </header>
 
 <main>
   <p class="kicker">Centre d'Excellence · Rabat</p>
   <h1>Formation en <span>développement des solutions digitales</span></h1>
-  <p class="lead">Concevez, construisez et déployez votre propre solution. 100 % pratique, en présentiel.</p>
-
-  <ul class="benefits">
-    <li>Un MVP fonctionnel livré à la fin de la formation</li>
-    <li>Tableaux de bord, sécurité, automatisation</li>
-    <li>Ateliers pratiques avec encadrement de terrain</li>
-  </ul>
 
   <!-- ===== SECTION RÉSERVATION (isolée) ===== -->
   <section id="reservation" class="form-box" aria-label="Formulaire de réservation">
@@ -95,7 +90,7 @@ fbq('track', 'PageView');
   // 2) Succès de la réservation : l'iframe envoie un postMessage,
   //    on déclenche l'événement Lead sur CE domaine puis on redirige.
   window.addEventListener('message', function (e) {
-    if (e.origin !== 'https://treso.ma') return;           // sécurité : origine attendue
+    if (e.origin !== 'https://treso.ma') return;
     if (!e.data || e.data.type !== 'mid-reservation-success') return;
     if (typeof fbq === 'function') fbq('track', 'Lead');
     window.location.href = 'merci.html' + window.location.search;
